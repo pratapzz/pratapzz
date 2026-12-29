@@ -21,7 +21,7 @@ I'm **Pratap Paul**, an Indian 🇮🇳 Computer Science student passionate abou
 [![Visit my portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-007ec6)](https://pratap-paul.pratappaul450.workers.dev/)
 
 <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xm4vz4g3gphdtvchw5hi4zh6ee&amp;cover_image=true&amp;theme=default&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false" alt="Now playing on Spotify"></a>
+  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xm4vz4g3gphdtvchw5hi4zh6ee&amp;cover_image=true&amp;theme=natemoo-re&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false" alt="Now playing on Spotify"></a>
 </p>
 
 # 💻 Tech Stack:
