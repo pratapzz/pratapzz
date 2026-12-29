@@ -4,6 +4,10 @@
 
 # 💫Hello, World! I'm Pratap,an Indian Developer🇮🇳👋
 
+<p align="center">
+  <img src="./profile/typing.svg" width="430" alt="Creative Technologist · Developer · Designer · Dream. Code. Repeat.">
+</p>
+
 I'm **Pratap Paul**, an Indian 🇮🇳 Computer Science student passionate about technology and software development.
 
 - 💻 Exploring the world of coding.
@@ -41,3 +45,6 @@ I'm **Pratap Paul**, an Indian 🇮🇳 Computer Science student passionate abou
   <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/pratapzz/pratapzz/output/github-contribution-grid-snake.svg">
 </picture>
 
+<p align="center">
+  <img src="./profile/wave.svg" width="100%" alt="Thanks for visiting!">
+</p>
