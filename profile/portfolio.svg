@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="162" viewBox="0 0 620 162">
+<title>Explore Pratap Paul’s portfolio</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#12152c"/><stop offset="1" stop-color="#30215c"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#ac92fb" opacity=".35"/></pattern>
+</defs>
+<rect x="1" y="1" width="618" height="160" rx="17" fill="url(#bg)" stroke="#66539b"/>
+<rect x="405" y="5" width="207" height="150" rx="16" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="44" font-weight="bold" font-size="28" fill="#fff">From sketches to games</text>
+<text x="27" y="74" font-size="17" fill="#dcd6fa">Browse my artwork and play in the arcade.</text>
+<rect x="26" y="95" width="212" height="44" rx="11" fill="#bfa8ff"/>
+<text x="43" y="123" font-size="17" font-weight="bold" fill="#18102e">Visit my portfolio</text>
+<path d="M202 123l13-13m-12 0h12v12" fill="none" stroke="#18102e" stroke-width="2.5"/>
+</g>
+<g transform="translate(509 81) rotate(-12)">
+<path d="M-68 44Q-82 41 -68 -16Q-62 -44 -37 -42H37Q62 -44 68 -16Q82 41 68 44Q53 54 31 22H-31Q-53 54 -68 44" fill="#7555cc" stroke="#110d28" stroke-width="5"/>
+<path d="M-68 34Q-79 30 -68 -16Q-62 -44 -37 -42H37Q62 -44 68 -16Q79 30 68 34Q53 44 31 13H-31Q-53 44 -68 34" fill="#ddd6ff" stroke="#110d28" stroke-width="4"/>
+<path d="M-45 -27h12v11h11v12h-11V7h-12V-4h-11v-12h11Z" fill="#211941"/>
+<circle cx="31" cy="-4" r="9" fill="#8864ee" stroke="#211941" stroke-width="3"/><circle cx="49" cy="-19" r="9" fill="#51e2ee" stroke="#211941" stroke-width="3"/>
+<path stroke="#453473" stroke-width="5" stroke-linecap="round" d="M-12 -3h6M6 -3h6"/>
+</g>
+<path fill="#65eaff" d="M426 21l3 11 11 3-11 3-3 11-3-11-11-3 11-3zM570 114l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+</svg>

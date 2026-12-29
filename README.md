@@ -18,9 +18,12 @@ I'm **Pratap Paul**, an Indian 🇮🇳 Computer Science student passionate abou
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__its_pratap__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/pratap-paul-21b240423) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/iampratappaul) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/its_pratap_paul) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratappaul450@gmail.com) 
 
-[![Visit my portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-007ec6)](https://pratap-paul.pratappaul450.workers.dev/)
+<p align="center">
+  <a href="https://pratap-paul.pratappaul450.workers.dev/"><img src="./profile/portfolio.svg" width="620" alt="Visit my portfolio — browse my artwork and play in the arcade"></a>
+</p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Spotify-121212?style=flat&amp;logo=spotify&amp;logoColor=1ED760" height="24" alt="Spotify"><br>
   <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xm4vz4g3gphdtvchw5hi4zh6ee&amp;cover_image=true&amp;theme=natemoo-re&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false" alt="Now playing on Spotify"></a>
 </p>
 
