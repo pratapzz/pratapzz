@@ -19,7 +19,7 @@ I'm **Pratap Paul**, an Indian 🇮🇳 Computer Science student passionate abou
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__its_pratap__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/pratap-paul-21b240423) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/iampratappaul) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/its_pratap_paul) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratappaul450@gmail.com) 
 
 <p align="center">
-  <a href="https://pratap-paul.pratappaul450.workers.dev/"><img src="./profile/portfolio.svg" width="620" alt="Visit my portfolio — browse my artwork and play in the arcade"></a>
+  <a href="https://pratap-paul.pratappaul450.workers.dev/"><img src="./profile/pixel-sunset.png" width="620" alt="Visit my portfolio — browse my artwork and play in the arcade"></a>
 </p>
 
 <p align="center">
